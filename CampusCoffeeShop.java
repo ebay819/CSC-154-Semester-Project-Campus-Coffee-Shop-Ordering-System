@@ -11,9 +11,9 @@ public class CampusCoffeeShop {
         ArrayList<MenuItem> menu = new ArrayList<>();
 
         // Starting menu items
-        menu.add(new MenuItem("Coffee", 3.00));
-        menu.add(new MenuItem("Latte", 4.00));
-        menu.add(new MenuItem("Cappuccino", 4.50));
+        menu.add(new MenuItem("Coffee", 4.00));
+        menu.add(new MenuItem("Latte", 5.00));
+        menu.add(new MenuItem("Cappuccino", 5.50));
         menu.add(new MenuItem("Hot Chocolate", 3.50));
 
         int orderNumber = 1001;
@@ -21,9 +21,7 @@ public class CampusCoffeeShop {
 
         while (choice != 5) {
 
-            System.out.println("\n====================================");
-            System.out.println(" CAMPUS COFFEE SHOP ORDERING SYSTEM");
-            System.out.println("====================================");
+            System.out.println("********** CAMPUS COFFEE SHOP **********");
 
             System.out.println("\n1. Student - Place an Order");
             System.out.println("2. Student - Check Order Status");
@@ -46,7 +44,7 @@ public class CampusCoffeeShop {
                 managerMenu(input, menu);
 
             } else if (choice == 5) {
-                System.out.println("\nThank you for visiting!");
+                System.out.println("\nThank you for visiting the Campus Coffee Shop!");
 
             } else {
                 System.out.println("\nInvalid choice. Please try again.");
@@ -332,7 +330,7 @@ public class CampusCoffeeShop {
                     if (item.available) {
                         System.out.println(item.name + " is now available.");
                     } else {
-                        System.out.println(item.name + " is now unavailable.");
+                        System.out.println(item.name + " is unavailable.");
                     }
                 }
 

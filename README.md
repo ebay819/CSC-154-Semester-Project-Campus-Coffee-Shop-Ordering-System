@@ -38,15 +38,15 @@ Features:
 	* There are two ways to get the program
 		1. Clone the Repository
 			- Open a terminal and enter:
-				*git clone https://github.com/ebay819/CSC-154-Semester-Project-Campus-Coffee-Shop-Ordering-System.git
+				git clone https://github.com/ebay819/CSC-154-Semester-Project-Campus-Coffee-Shop-Ordering-System.git
 		2. Download the repository as a ZIP file from GitHub and extract it. 
 	
 ### How to run the program using Visual Studio Code:
 	* Ensure latest Java JDK is installed. 
 	* All files must be located in the same folder.
 	* Open new Terminal and run the following commands:
-			*javac MenuItem.java Order.java CampusCoffeeShop.java*
-      		*java CampusCoffeeShop*
+			javac MenuItem.java Order.java CampusCoffeeShop.java
+      		java CampusCoffeeShop
 
 ### Project Structure
 	CampusCoffeeShop/

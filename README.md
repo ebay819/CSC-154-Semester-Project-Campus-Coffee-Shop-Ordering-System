@@ -1,9 +1,9 @@
 # CSC-154-Campus-Coffee-Shop-Ordering-System
 
-Description:
-The campus coffee shop is tired of writing orders on paper cups. They want a simple digital system where students can place an order, baristas can see the queue and mark drinks as "done," and the manager can update the menu. The Campus Coffee Shop Ordering System is a java-based program that was designed to make drinks at a campus coffee shop easier and more organized. 
+# Description:
+	The campus coffee shop is tired of writing orders on paper cups. They want a simple digital system where students 	can place an order, baristas can see the queue and mark drinks as "done," and the manager can update the menu. The 	Campus Coffee Shop Ordering System is a java-based program that was designed to make drinks at a campus coffee 		shop easier and more organized. 
 
-*Note: This project was developed as part of a software development course.*
+	*Note: This project was developed as part of a software development course.*
 
 Features:
 

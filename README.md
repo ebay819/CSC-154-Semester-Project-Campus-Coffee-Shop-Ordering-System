@@ -57,7 +57,7 @@ Features:
 	|-- README.md 
 
 ## Limitations
-	This project is currently a console-based Java application. Orders and menu changes are only stored in the program memory while the program is running. Information is not permanently saved to a database. When the program is closed, all newly created data is lost. This program is designed to be a working prototype showing the basic ordering and management process of a campus coffee shop. 
+This project is currently a console-based Java application. Orders and menu changes are only stored in the program memory while the program is running. Information is not permanently saved to a database. When the program is closed, all newly created data is lost. This program is designed to be a working prototype showing the basic ordering and management process of a campus coffee shop. 
 
 ### Creator Information 
 	Project: Campus Coffee Shop Ordering System

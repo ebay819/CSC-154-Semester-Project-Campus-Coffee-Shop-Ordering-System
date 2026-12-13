@@ -28,7 +28,7 @@ Features:
 		* Update existing drink names and prices
 		* Remove drinks no longer available
 
-Required Technology:
+## Required Technology:
 	* Visual Studio Code or another Java-comparable environment
 	* Java Development Kit - JDK 17 or newer
 	* A terminal or command prompt
@@ -40,21 +40,20 @@ How to get the project
 			- Open a terminal and enter:
 				*git clone 
 	
-How to run the program using Visual Studio Code:
+### How to run the program using Visual Studio Code:
 	* Ensure latest Java JDK is installed. 
 	* All files must be located in the same folder.
 	* Open new Terminal and run the following commands:
 			*javac MenuItem.java Order.java CampusCoffeeShop.java*
       		*java CampusCoffeeShop*
 
-Project Structure
-
-CampusCoffeeShop/
-|
-|-- CampusCoffeeShop.java (*contains main application, student ordering system, barista menu, manager menu, and logic*)
-|-- Order.java (*contains the order class used to store order information*)
-|-- MenuItem.java (*contains the MenuItem class used to store drink information*)
-|-- README.md 
+### Project Structure
+	CampusCoffeeShop/
+	|
+	|-- CampusCoffeeShop.java (*contains main application, student ordering system, barista menu, manager menu, and logic*)
+	|-- Order.java (*contains the order class used to store order information*)
+	|-- MenuItem.java (*contains the MenuItem class used to store drink information*)
+	|-- README.md 
 
 
 
